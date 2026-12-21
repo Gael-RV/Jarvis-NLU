@@ -1,0 +1,79 @@
+commande,intention
+ouvre chrome,ouvrir_chrome
+lance chrome,ouvrir_chrome
+ouvre google chrome,ouvrir_chrome
+demarre mon navigateur,ouvrir_chrome
+je veux naviguer sur internet,ouvrir_chrome
+ouvre le navigateur web,ouvrir_chrome
+ouvre calculatrice,ouvrir_calculatrice
+lance la calculatrice,ouvrir_calculatrice
+demarre calculatrice,ouvrir_calculatrice
+je veux faire un calcul,ouvrir_calculatrice
+ouvre mon application calculatrice,ouvrir_calculatrice
+affiche la calculatrice,ouvrir_calculatrice
+quelle heure est il,demander_heure
+donne moi l heure,demander_heure
+il est quelle heure,demander_heure
+peux tu me donner l heure,demander_heure
+affiche l heure actuelle,demander_heure
+dis moi l heure,demander_heure
+joue de la musique,jouer_musique
+lance une musique,jouer_musique
+mets de la musique,jouer_musique
+je veux ecouter une chanson,jouer_musique
+joue une chanson,jouer_musique
+lance ma playlist,jouer_musique
+arrete la musique,arreter_musique
+stop la musique,arreter_musique
+coupe le son,arreter_musique
+ferme le navigateur,arreter_musique
+arrete la chanson,arreter_musique
+ferme tous les navigateurs,arreter_musique
+eteins ordinateur,eteindre_pc
+arrete mon ordinateur,eteindre_pc
+je veux eteindre le pc,eteindre_pc
+eteins mon pc,eteindre_pc
+arrete mon pc,eteindre_pc
+je souhaite eteindre mon ordinateur,eteindre_pc
+mets le pc en veille,mise_en_veille_pc
+mets mon ordinateur en veille,mise_en_veille_pc
+active la veille,mise_en_veille_pc
+endors le pc,mise_en_veille_pc
+je veux mettre mon pc en veille,mise_en_veille_pc
+suspendre mon ordinateur,mise_en_veille_pc
+recherche python sur google,rechercher_google
+cherche des informations sur internet,rechercher_google
+trouve des cours de programmation,rechercher_google
+recherche machine learning,rechercher_google
+cherche des actualites informatiques,rechercher_google
+fais une recherche sur google,rechercher_google
+ouvre mes documents,ouvrir_dossier
+ouvre le dossier telechargements,ouvrir_dossier
+ouvre mon bureau,ouvrir_dossier
+affiche mes images,ouvrir_dossier
+ouvre mon dossier musique,ouvrir_dossier
+accede aux documents,ouvrir_dossier
+ouvre visual studio code,ouvrir_application
+lance vscode,ouvrir_application
+ouvre word,ouvrir_application
+demarre excel,ouvrir_application
+ouvre le bloc notes,ouvrir_application
+lance powershell,ouvrir_application
+prends une capture d ecran,capture_ecran
+fais un screenshot,capture_ecran
+photographie mon ecran,capture_ecran
+capture mon bureau,capture_ecran
+je veux une capture ecran,capture_ecran
+enregistre mon ecran,capture_ecran
+donne moi les informations du pc,informations_systeme
+quel est mon systeme exploitation,informations_systeme
+combien de ram possede mon ordinateur,informations_systeme
+affiche les caracteristiques du pc,informations_systeme
+montre les informations systeme,informations_systeme
+quel processeur utilise mon ordinateur,informations_systeme
+verrouille mon ordinateur,verrouiller_pc
+bloque le pc,verrouiller_pc
+verrouille la session,verrouiller_pc
+je veux verrouiller mon pc,verrouiller_pc
+bloque mon ordinateur,verrouiller_pc
+verrouille mon ecran,verrouiller_pc
